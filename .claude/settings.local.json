@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm init:*)",
+      "Bash(npm run compile:*)",
+      "Bash(npm run build:*)",
+      "Read(//Users/zhuyingjie/code/zama/**)",
+      "Bash(tree:*)",
+      "Bash(cat:*)",
+      "Bash(npm run deploy:*)",
+      "Bash(npm run dev:*)",
+      "Bash(VERCEL_ORG_ID=team_placeholder VERCEL_PROJECT_ID=prj_placeholder vercel --token q1ikHtSDSVEPTPVkP2O7j2Kb --yes --prod)",
+      "Bash(vercel --token q1ikHtSDSVEPTPVkP2O7j2Kb --yes --prod)",
+      "Bash(vercel deploy:*)",
+      "Bash(vercel build:*)",
+      "Bash(vercel --token q1ikHtSDSVEPTPVkP2O7j2Kb --prod --force)",
+      "Bash(git init:*)",
+      "Bash(git branch:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nfeat: Complete FHE Parcel Classification System\n\nImplemented a fully functional encrypted parcel classification system using Zama''s FHE technology.\n\n## Core Features\n- FHE-based weight classification (S/M/L/XL categories)\n- Zero-knowledge proof generation\n- Client-side encryption with Zama SDK\n- Smart contract deployed on Sepolia testnet\n- MetaMask wallet integration\n\n## Frontend Implementation\n- React 18.3 + TypeScript 5.8 + Vite 5.4\n- Real-time blockchain data integration\n- History page with user''s classification records\n- Discovery page with global network events\n- Responsive UI with shadcn/ui components\n\n## Smart Contract\n- Deployed to Sepolia: 0x12cEDE7b9adb335A1b5b3042144BB24B85223006\n- FHE computation in encrypted state\n- Only classification results are revealed (not weights)\n- ACL permission management\n\n## Technical Achievements\n- Fixed 5 critical technical issues\n- WASM loading configuration (5.2 MB)\n- Browser polyfills for Node.js modules\n- Vercel deployment with CORS headers\n- Real-time event listening\n\n## Documentation\n- 17 comprehensive documentation files\n- Complete troubleshooting guides\n- Deployment instructions\n- Testing procedures\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(brew install:*)",
+      "Bash(gh auth login:*)",
+      "Bash(rm:*)",
+      "Bash(git config:*)",
+      "Bash(git commit --amend -m \"$(cat <<''EOF''\nfeat: Complete FHE Parcel Classification System\n\nImplemented a fully functional encrypted parcel classification system using Zama''s FHE technology.\n\n## Core Features\n- FHE-based weight classification (S/M/L/XL categories)\n- Zero-knowledge proof generation\n- Client-side encryption with Zama SDK\n- Smart contract deployed on Sepolia testnet\n- MetaMask wallet integration\n\n## Frontend Implementation\n- React 18.3 + TypeScript 5.8 + Vite 5.4\n- Real-time blockchain data integration\n- History page with user''s classification records\n- Discovery page with global network events\n- Responsive UI with shadcn/ui components\n\n## Smart Contract\n- Deployed to Sepolia: 0x12cEDE7b9adb335A1b5b3042144BB24B85223006\n- FHE computation in encrypted state\n- Only classification results are revealed (not weights)\n- ACL permission management\n\n## Technical Achievements\n- Fixed 5 critical technical issues\n- WASM loading configuration (5.2 MB)\n- Browser polyfills for Node.js modules\n- Vercel deployment with CORS headers\n- Real-time event listening\nEOF\n)\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
